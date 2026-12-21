@@ -3,7 +3,7 @@ GEM
   specs:
     base64 (0.3.0)
     connection_pool (3.0.3)
-    json (3.2.0)
+    json (3.3.1)
     logger (1.7.0)
     nio4r (2.7.5)
     puma (7.2.4)
@@ -16,7 +16,7 @@ GEM
       rack (>= 3)
     redis (5.4.1)
       redis-client (>= 0.22.0)
-    redis-client (0.31.0)
+    redis-client (0.32.0)
       connection_pool
     sidekiq (8.0.10)
       connection_pool (>= 2.5.0)
@@ -39,7 +39,7 @@ DEPENDENCIES
 CHECKSUMS
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
-  json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
+  json (3.3.1) sha256=004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   nio4r (2.7.5) sha256=6c90168e48fb5f8e768419c93abb94ba2b892a1d0602cb06eef16d8b7df1dca1
   puma (7.2.4) sha256=abba6fb5d44354bb8dd904b34eb8f4071c23fffe3a9983dc49fd601a8e680ca3
@@ -47,7 +47,7 @@ CHECKSUMS
   rack-session (2.1.2) sha256=595434f8c0c3473ae7d7ac56ecda6cc6dfd9d37c0b2b5255330aa1576967ffe8
   rackup (2.3.1) sha256=6c79c26753778e90983761d677a48937ee3192b3ffef6bc963c0950f94688868
   redis (5.4.1) sha256=b5e675b57ad22b15c9bcc765d5ac26f60b675408af916d31527af9bd5a81faae
-  redis-client (0.31.0) sha256=6820cb2a21e6795a823141f50fd25e655de2b8dc8ff833b43509a27b0263fd75
+  redis-client (0.32.0) sha256=f4f25913b4b14cd71bf30107fb368c42d7a45835a279c3f1c08b20927fb2ac4d
   sidekiq (8.0.10) sha256=37ccd8da8d46f6779b8655cb30c1bfcb0decd57e890ff56d8b8252a5d9a84cd6
 
 BUNDLED WITH
